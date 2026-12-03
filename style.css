@@ -1,0 +1,71 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url(fontes/dm-sans-v16-latin-300.woff2) format('woff2');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url(fontes/dm-sans-v16-latin-500.woff2) format('woff2');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url(fontes/dm-sans-v16-latin-700.woff2) format('woff2');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Bricolage Grotesque';
+    src: url(fontes/bricolage-grotesque-v8-latin-700.woff2) format('woff2');
+    font-weight: 700;
+}
+
+:root {
+    --fundo: rgb(8, 15, 38);
+    --crt: rgb(17, 27, 56);
+    --txt: rgb(236, 239, 247);
+    --txt-suave: rgb(163, 172, 196);
+    --borda: rgb(37, 50, 88);
+    --destaque: rgb(129, 140, 248);
+    --botao: rgb(79, 70, 229);
+    --botao-hover: rgb(99, 102, 241);
+    --etiqueta-fundo: rgba(129, 140, 248, 0.16);
+    --etiqueta-txt: rgb(199, 210, 254);
+    --cor-html: rgb(227, 79, 38);
+    --cor-css: rgb(38,77, 228);
+    --cor-js: rgb(214, 171, 0);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--destaque);
+    color: var(--txt);
+    font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+a {
+    color: var(--destaque);
+}
+
+h1, h2, h3 {
+    font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+strong, b {
+    font-weight: 500;
+}
+
