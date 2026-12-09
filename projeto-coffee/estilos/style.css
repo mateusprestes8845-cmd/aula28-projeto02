@@ -1,0 +1,289 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Limelight&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+:root {
+    --marron-escuro: #1B1615;
+    --marron-medio: #322F20;
+    --marron-claro: #6A5837;
+    --laranja: #F7B538;
+    --creme: #FBF2C0;
+    
+    --font-titulo: "Limelight", sans-serif;
+    --font-texto: "Cabin", sans-serif: 
+
+}
+
+body {
+    display: grid;
+}
+
+header {
+    background-image: url(../imagens/cafe-graos.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center center;
+    min-height: 60vh;
+    color: var(--creme);
+}
+
+header .container {
+    background-image: linear-gradient(to botton, rgba(0, 0, 0, 0), var(--marron-escuro));
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+header .item {
+    text-align: center;
+    width: 100%;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+header h1 {
+    font-family: var(--font-titulo;
+    font-size: 2.4em;
+}
+
+header p {
+    font-family: var(--font-texto);
+    font-size: 1.3em;
+}
+
+main {
+    display: grid;
+    grid-template-rows: auto auto auto;
+    grid-template-columns: 100%;
+    background-color: var(--marron-escuro);
+}
+
+main > div {
+    background-color: var(--marron-escuro);
+    color: var(--creme);
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+    
+}
+
+main #historia {
+    width: 100%;
+    max-width: 300px;
+    align-self: center;
+}
+
+#historia > h2 {
+    font-family: var(--font-titulo);
+    font-size: 1.9em;
+    text-align: center;
+    margin: 20px;
+
+}
+
+#historia > p {
+    font-family: var(--font-texto);
+    font-size: 1.1em;
+    text-align: justify;
+}
+
+#sabores {
+     background-color: var(--marron-escuro) ;
+     display: flex;
+     flex-direction: column;
+}
+
+#sabores .item {
+    padding: 110px 15px 25px;
+}
+
+#sabores .foto {
+    width: 100%;
+    aspect-ratio: 1920 / 2132;
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0), var(--marron-escuro)), url(../imagens/xicaras-vertical.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+
+#sabores p {
+    font-family: var(--font-titulo);
+    font-size: 1.6em;
+    text-align: center;
+    color: var(--creme);
+}
+
+#cardapio {
+    background-color: var(--marron-medio);
+    color: var(--creme);
+    padding: 48px 20px;
+}
+
+#cardapio h2 {
+    font-family: var(--font-titulo);
+    font-size: 1.9em;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+#cardapio.lista {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.item-cardapio {
+    background-color: var(--marron-escuro);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.item-cardapio h3 {
+    font-family: var(--font-titulo);
+    font-size: 1.3em;
+    margin-bottom: 6px;
+}
+
+.item-cardapio .preco {
+    font-family: var(--font-texto);
+    font-weight: bold;
+    color: var(--laranja);
+    margin-bottom: 8px;
+}
+
+.item-cardapio .descricao {
+     font-family: var(--font-texto);
+     font-size: 0.95em;
+}
+#fotos {
+    background-color: var(--creme);
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    padding: 20px 0px;
+}
+
+#fotos .fotos-estatico {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+#fotos .fotos-estatico img {
+    width: 100;
+    max-width: 500px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#fotos .galeria {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 650px;
+    min-width: 0;
+}
+
+#fotos .fotos-wap {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 10ox;
+}
+
+#fotos img {
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+#fotos #foto-galeria {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+#fotos .previw {
+    flex: 0 1 65px;
+    min-width: 0;
+    opacity: 0.75;
+}
+
+#fotos-anterior {
+    -webkit-mask-image: linear-gradient(to right. black 35%, transparent);
+    mask-image: linear-gradient(to  )
+}
+
+.selo {
+    align-self: center;
+    font-family: var(--font-texto);
+    font-size: 0.9em;
+    font-weight: bold;
+    padding: 5px 14px;
+    border-radius: 10px;
+}
+
+.selo-aberto {
+    background-color: var(--laranja);
+    color: var(--marron-escuro);
+}
+
+.selo-fechado {
+    background-color: var(--marron-claro);
+    color: var(--creme);
+}
+
+footer {
+    background-color: var(--marron-escuro);
+    color: var(--creme);
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+footer > div#texto {
+    text-align: center;
+    display: flex;
+    gap: 15px;
+
+}
+
+#btn-topo {
+    display: none;
+    position:fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--marron-escuro);
+    color: var(--creme);
+    font-size: 1.3em;
+    cursor: pointer;
+    z-index: 100;
+}
+
+#btn-topo-visivel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}

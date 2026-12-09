@@ -1,0 +1,64 @@
+@charset "UTF-8";
+
+@media (min-width: 600px) {
+
+    header h1 {
+        font-size: 3.4em;
+    }
+
+    header p {
+        font-size: 1.8em;
+    }
+
+    #sabores {
+        padding: 0px;
+    }
+
+    #sabores .item {
+        padding: 110px 30px 40px;
+    }
+
+    #sabores .foto {
+        display: block;
+        width: 100%;
+        aspect-ratio: 2073 / 1037;
+        background-image: linear-gradient(to top, rgba(0, 0, 0, 0), var (--marron-escuro)), url(../imagens/xicaras-horizontal.jpg);
+    }
+
+    #sabores p {
+        font-size: 1.5em;
+    }
+
+    #fotos .fotos-estatico {
+        display: none;
+    }
+    
+    #fotos img {
+        height: 350px;
+    }
+
+    #fotos .galeria {
+        display: flex;
+        
+    }
+
+    footer h2 {
+
+    }
+
+    footer p {
+        font-size: 1.3em;
+    }
+}
+
+@media (min-width: 1024px){
+    header h1 {
+        
+    }
+
+    header p {
+        font-size: 2.3em;
+    }
+
+    main 
+}

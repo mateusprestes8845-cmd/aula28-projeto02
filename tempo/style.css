@@ -1,0 +1,373 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'DM Sans';
+    font-weight: 300;
+    font-display: swap;
+    src: url('fontes/dm-sans-v16-latin-300.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-weight: 500;
+    font-display: swap;
+    src: url('fontes/dm-sans-v16-latin-500.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-weight: 600;
+    font-display: swap;
+    src: url('fontes/dm-sans-v16-latin-600.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-style: italic;
+    font-weight: 600;
+    font-display: swap;
+    src: url('fontes/dm-sans-v16-latin-600italic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-weight: 700;
+    font-display: swap;
+    src: url('fontes/dm-sans-v16-latin-700.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Bricolage Grotesque';
+    font-weight: 700;
+    font-display: swap;
+    src: url('fontes/bricolage-grotesque-v8-latin-700.woff2') format('woff2');
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: rgb(3, 1, 45);
+    color: white;
+    font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    line-height: 1.2;
+    padding-bottom: 80px;
+}
+
+img {
+    max-width: 100%;
+}
+
+input, button, select {
+    font: inherit;
+    width: 100%;
+    border: none;
+
+}
+
+header, main {
+    width: calc(100% - 32px);
+    margin: 0 auto;
+}
+
+.bl {
+    background-color: rgb(39, 37, 65);
+    border: 1px solid rgb(61, 59, 94);
+    border-radius: 12px;
+}
+
+.titulo-secao {
+    font-size: 20px;
+}
+
+header {
+    display: grid;
+    justify-items: center;
+    padding-top: 48px;
+    margin-bottom: 32px;
+}
+
+h1 {
+    font-family: 'Bricolage Grotesque', Arial, Helvetica, sans-serif;
+    font-size: 52px;
+    text-align: center;
+    margin-bottom: 48px;
+    max-width: 520px;
+}
+
+#buscar {
+    display: grid;
+    gap: 12px 16px;
+    width: 100%;
+    max-height: 656px;
+}
+
+#txtbuscar {
+   background-color: rgb(39, 37, 65) url('imagens/icon-search.svg') no-repeat 24px center;
+   color: rgb(213, 212, 217);
+   font-size: 20px;
+   padding: 16px 20px 16px 60px;
+   border-radius: 12px;
+}
+
+#txtbuscar:focus {
+    outline: 2px solid rgb(213,212, 217);
+}
+
+#btnBuscar {
+    background-color:  rgb(68, 85, 218);
+    color: white;
+    font-size: 20px;
+    padding: 16px 24px;
+    border-radius: 12px;
+    transition: background-color 120ms ease-in-out;
+}
+
+#btnBuscar:hover {
+    background-color: rgb(45, 28, 156);
+    cursor: pointer;
+}
+
+#painel {
+    display: grid;
+    gap: 32px;
+    grid-template-areas: 
+          'atual'
+          'diaria'
+          'por-hora';
+}
+
+#atual {
+    grid-area: atual;
+}
+
+#crt-atual {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding: 40px 24px;
+    background: rgb(45, 28, 156 ) url('imagens/bg-today-small.svg') no-repeat center bottom;
+    background-size: cover;
+    border-radius: 20px;
+    overflow: clip;
+}
+
+#local {
+    text-align: center;
+}
+
+#cdd {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+#data {
+    font-size: 18px;
+    color: rgb(213, 212, 217);
+}
+
+#infor-atual {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#icone-atual {
+    width: 120px;
+    height: auto;
+}
+
+#tempe-atual {
+    font-size: 96px;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1;
+    letter-spacing: -2%;
+}
+
+
+#condicoes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.condicao {
+    padding: 20px;
+}
+
+.condicao-titulo {
+    font-size: 18px;
+    color: rgb(213, 212, 217);
+    margin-bottom: 24px;
+}
+
+.condicao-valor {
+    font-size: 32px;
+    font-weight: 300; 
+}
+
+#diaria {
+    grid-area: diaria;
+}
+
+#diaria .titulo-secao {
+  margin-bottom: 20px;
+}
+
+#dias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    min-height: 166px;
+}
+
+.dia {
+    display: grid;
+    justify-items: center;
+    gap: 16px;
+    padding: 16px 10px;
+    text-align: center;
+}
+
+.dia-nome {
+    font-size: 18px;
+}
+
+.dia-icone {
+    width: 60px;
+    height: auto;
+}
+
+.dia-temps {
+    justify-self: stretch;
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+}
+
+.dia-min {
+    color: rgb(213, 212, 217);
+}
+
+#por-hora {
+    grid-area: por-hora;
+    position: relative;
+}
+
+#por-hora-conteudo {
+    background-color: rgb(39, 37, 65 );
+    border-radius: 20px;
+    padding: 20px 16px;
+    max-height: 60vh;
+    overflow-y: scroll;
+}
+
+#por-hora-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 16px;
+}
+
+#por-hora .titulo-secao {
+    font-weight: 600;
+}
+
+#selDia {
+    background-color: rgb(49, 47, 75);
+    color: white;
+    font-size: 14px;
+    width: auto;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+#horas {
+    display: grid;
+    gap: 16px;
+}
+
+.hora {
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px 10px 12px;
+    min-height: 60px;
+    background-color: rgb(49, 47, 75);
+    border: 1px solid rgb(61, 59, 94);
+    border-radius: 8px;
+}
+
+.hora-icone {
+    width: 40px;
+    height: auto;
+}
+
+.hora-texto {
+    font-size: 20px;
+}
+
+.hora-temp {
+    font-size: 16px;
+    justify-self: end;
+}
+
+
+@media (min-width: 700px) {
+        header, main {
+            width: min(calc(100% - 48px), 1216x);
+        }
+
+        #buscar {
+            grid-template-columns: 1fr auto;
+        }
+
+        #crt-atual {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            background-image: url(imagens/bg-today-large.svg);
+            padding-top: 83px;
+            padding-bottom: 83px;
+        }
+
+        #condicoes {
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        #dias {
+            grid-template-columns: repeat(7, 1fr);
+        }
+
+        #selDia {
+            font-size: 16px;
+        }
+}
+
+@media (min-width: 1000px) {
+    h1 {
+        max-width: none;
+    }
+
+    #painel {
+        gap: 48px 32px;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas: 
+        'atual atual por-hora'
+        'diaria diaria por-hora';
+    }
+
+    #por-hora-conteudo {
+        position: absolute;
+        height: 100%;
+        max-height: none;
+    }
+}
